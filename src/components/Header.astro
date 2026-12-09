@@ -15,15 +15,15 @@ const beforeCare = [
 ];
 
 const afterCare = [
-  { href: '/#gallery', label: 'Gallery' },
-  { href: '/#services', label: 'Services' },
-  { href: '/#reviews', label: 'Reviews' },
+  { href: '/#conditions', label: 'Conditions' },
   { href: '/#contact', label: 'Contact' },
 ];
 
-const careActive = careMenu.some((group) =>
-  group.slugs.some((slug) => currentPath === `/${slug}`),
-);
+const careActive =
+  currentPath === '/chiropractic-care' ||
+  careMenu.some((group) =>
+    group.slugs.some((slug) => currentPath === `/${slug}`),
+  );
 ---
 
 <header class="site-header" id="site-header">
@@ -62,6 +62,14 @@ const careActive = careMenu.some((group) =>
             <svg class="caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="dropdown">
+            <div class="dropdown-group">
+              <a
+                href="/chiropractic-care"
+                class:list={['dropdown-link', 'dropdown-overview', { active: currentPath === '/chiropractic-care' }]}
+              >
+                All Chiropractic Care
+              </a>
+            </div>
             {careMenu.map((group) => (
               <div class="dropdown-group">
                 {group.label && <p class="dropdown-label">{group.label}</p>}
@@ -267,6 +275,12 @@ const careActive = careMenu.some((group) =>
   .dropdown-link.active {
     color: var(--bone-white);
     background: rgba(246, 241, 232, 0.9);
+  }
+
+  .dropdown-overview {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--teal-glow);
   }
 
   .nav-phone {

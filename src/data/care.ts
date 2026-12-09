@@ -105,9 +105,7 @@ export const carePages: CarePage[] = [
       { title: 'Check it', text: 'Follow-up tells us whether the correction held.' },
     ],
     photos: [
-      photo('IMG_5198.jpg', 'Chiropractic adjustment at Precision Spinal Care'),
       photo('IMG_5202.jpg', 'Hands-on spinal care in the Perrysburg office'),
-      photo('IMG_5251.jpg', 'Reviewing posture findings related to back pain'),
     ],
   },
   {
@@ -165,9 +163,6 @@ export const carePages: CarePage[] = [
     ],
     photos: [
       photo('IMG_5255.jpg', 'Posture scan used in a scoliosis consult'),
-      photo('IMG_5258.jpg', 'Reviewing spinal alignment on screen'),
-      photo('IMG_5262.jpg', 'Structural posture findings at the clinic'),
-      photo('IMG_5272.jpg', 'Discussing alignment during a corrective visit'),
     ],
   },
   {
@@ -187,8 +182,6 @@ export const carePages: CarePage[] = [
     ],
     photos: [
       photo('IMG_5076.jpg', 'Quiet consult before an upper cervical correction'),
-      photo('IMG_5086.jpg', 'Patient visit focused on head and neck complaints'),
-      photo('IMG_5385.jpg', 'Seated consultation at Precision Spinal Care'),
     ],
   },
   {
@@ -209,8 +202,6 @@ export const carePages: CarePage[] = [
     ],
     photos: [
       photo('IMG_5280.jpg', 'CBCT imaging suite at Precision Spinal Care'),
-      photo('IMG_5295.jpg', 'Cone beam CT scanner in the Perrysburg office'),
-      photo('IMG_5318.jpg', '3D imaging room used for cervical scans'),
     ],
   },
   {
@@ -231,9 +222,6 @@ export const carePages: CarePage[] = [
     ],
     photos: [
       photo('IMG_5395.jpg', 'Dr. Taylor examining a patient’s foot'),
-      photo('IMG_5403.jpg', 'Foot and ankle exam at Precision Spinal Care'),
-      photo('IMG_5477.jpg', 'Red light therapy for the feet at Precision Spinal Care'),
-      photo('IMG_5480.jpg', 'Light therapy session for nerve symptoms in the feet'),
     ],
   },
   {
@@ -253,7 +241,6 @@ export const carePages: CarePage[] = [
       { title: 'Know the limit', text: 'We refer when the disc needs another kind of care.' },
     ],
     photos: [
-      photo('IMG_5276.jpg', 'Dr. Taylor reviewing spinal findings during a disc consult'),
       photo('IMG_5093.jpg', 'Therapy visit for spinal pain'),
     ],
   },
@@ -293,8 +280,6 @@ export const carePages: CarePage[] = [
     ],
     photos: [
       photo('IMG_5131.jpg', 'Therapy for an overuse injury at the clinic'),
-      photo('IMG_5133.jpg', 'Treatment visit for a work-related complaint'),
-      photo('IMG_5146.jpg', 'Hands-on recovery care in Perrysburg'),
     ],
   },
   {
@@ -313,9 +298,7 @@ export const carePages: CarePage[] = [
       { title: 'A full path', text: 'Spine, nerve, and extremity are one exam.' },
     ],
     photos: [
-      photo('IMG_5403.jpg', 'Extremity exam for limb pain'),
       photo('IMG_5417.jpg', 'Assessing a joint during a clinic visit'),
-      photo('IMG_5151.jpg', 'Therapy visit for an arm or leg complaint'),
     ],
   },
   {
@@ -372,10 +355,7 @@ export const carePages: CarePage[] = [
       { title: 'The whole child', text: 'We listen for regulation and comfort, not only pain.' },
     ],
     photos: [
-      photo('IMG_5208.jpg', 'Family visit at Precision Spinal Care'),
-      photo('IMG_5210.jpg', 'A family in the Perrysburg treatment room'),
       photo('IMG_5213.jpg', 'Parents and child during a clinic visit'),
-      photo('IMG_5237.jpg', 'Family in the treatment room at Precision Spinal Care'),
     ],
   },
   {
@@ -415,7 +395,6 @@ export const carePages: CarePage[] = [
     ],
     photos: [
       photo('IMG_5362.jpg', 'Chelsea, advanced nurse practitioner, speaking with a patient'),
-      photo('IMG_5366.jpg', 'Chelsea speaking with a patient during a wellness visit'),
     ],
   },
 ];

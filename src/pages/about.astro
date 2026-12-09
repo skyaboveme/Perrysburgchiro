@@ -3,7 +3,6 @@
  * about.astro — About Precision Spinal Care
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PhotoGallery from '../components/PhotoGallery.astro';
 ---
 
 <BaseLayout title="About Us — Precision Spinal Care" description="Learn about Dr. Taylor Mainous and our approach to structural corrective chiropractic care in Perrysburg, Ohio." currentPath="/about">
@@ -19,12 +18,13 @@ import PhotoGallery from '../components/PhotoGallery.astro';
   <section class="about-detail">
     <div class="container">
       <div class="about-detail-grid">
-        <div class="about-detail-image fade-up">
+        <div class="about-detail-image">
           <div class="about-image-frame">
             <img
               src="/gallery/IMG_5276.jpg"
               alt="Dr. Taylor Mainous talking with a patient"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
               width="1200"
               height="800"
             />
@@ -33,6 +33,7 @@ import PhotoGallery from '../components/PhotoGallery.astro';
               src="/gallery/IMG_5195.jpg"
               alt="Dr. Taylor Mainous performing a chiropractic adjustment"
               loading="lazy"
+              decoding="async"
               width="1200"
               height="800"
             />
@@ -41,10 +42,10 @@ import PhotoGallery from '../components/PhotoGallery.astro';
         <div class="about-detail-content">
           <h2 class="section-title">Dr. Taylor Mainous <span class="text-gold">D.C.</span></h2>
           <div class="gold-line"></div>
-          <p class="fade-up">Dr. Taylor is focused on delivering Structural Corrective care, utilizing objective analytics and research-backed methods. His approach is completely different from traditional chiropractic — no guessing, no cracking, just precise structural correction.</p>
-          <p class="fade-up">With state-of-the-art CBCT 3D imaging technology, Dr. Taylor can pinpoint exactly where the problems are in your spine and create a customized corrective plan backed by measurable data.</p>
-          <p class="fade-up">At Precision Spinal Care, our chiropractic team is ready to meet with you to discuss your needs. We will help design a program that is right for you — whether you're dealing with chronic pain, recovering from an injury, or looking to optimize your overall health.</p>
-          <p class="fade-up">Chelsea, his wife, is an advanced nurse practitioner at the practice.</p>
+          <p>Dr. Taylor is focused on delivering Structural Corrective care, utilizing objective analytics and research-backed methods. His approach is completely different from traditional chiropractic — no guessing, no cracking, just precise structural correction.</p>
+          <p>With state-of-the-art CBCT 3D imaging technology, Dr. Taylor can pinpoint exactly where the problems are in your spine and create a customized corrective plan backed by measurable data.</p>
+          <p>At Precision Spinal Care, our chiropractic team is ready to meet with you to discuss your needs. We will help design a program that is right for you — whether you're dealing with chronic pain, recovering from an injury, or looking to optimize your overall health.</p>
+          <p>Chelsea, his wife, is an advanced nurse practitioner at the practice who specializes in Regenerative Joint-related treatments.</p>
 
           <div class="about-values cards-stagger" style="margin-top: var(--space-xl);">
             <div class="value-item glass--subtle" style="padding: var(--space-md); border-radius: var(--radius-md);">
@@ -64,8 +65,6 @@ import PhotoGallery from '../components/PhotoGallery.astro';
       </div>
     </div>
   </section>
-
-  <PhotoGallery />
 
 </BaseLayout>
 

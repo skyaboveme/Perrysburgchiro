@@ -1,0 +1,172 @@
+---
+/**
+ * chiropractic-care.astro — Overview of Chiropractic Care services
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { careBySlug, careMenu } from '../data/care';
+
+const groupTitles = [
+  'Core Chiropractic Care',
+  'Spine Related',
+  'Specialized Diagnostics & Nerve Care',
+  'Injuries',
+  'Extremities',
+  'Family Chiropractic',
+];
+---
+
+<BaseLayout
+  title="Chiropractic Care — Precision Spinal Care"
+  description="Explore structural corrective chiropractic services, 3D CBCT imaging, and specialized care at Precision Spinal Care in Perrysburg, Ohio."
+  currentPath="/chiropractic-care"
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label" style="justify-content:center;">Chiropractic Care</span>
+      <h1 class="text-center">Structural <span class="text-teal">Chiropractic Care</span></h1>
+      <p class="page-hero-sub text-center mx-auto">
+        Objective diagnostics, 3D CBCT imaging, and gentle corrective care tailored to the root cause of your symptoms.
+      </p>
+    </div>
+  </section>
+
+  <section class="care-directory">
+    <div class="container">
+      {careMenu.map((group, index) => (
+        <div class="care-group">
+          <h2 class="care-group-title">{group.label ?? groupTitles[index]}</h2>
+          <div class="gold-line"></div>
+          <div class="care-grid">
+            {group.slugs.map((slug) => {
+              const page = careBySlug[slug];
+              const leadPhoto = page.photos[0];
+              return (
+                <a class="care-card card" href={`/${page.slug}`}>
+                  {leadPhoto && (
+                    <img
+                      class="care-card-photo"
+                      src={leadPhoto.src}
+                      alt={leadPhoto.alt}
+                      width="1200"
+                      height="800"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
+                  <h3>{page.title}</h3>
+                  <p>{page.lede}</p>
+                  <span class="care-card-link">
+                    Learn more
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  </span>
+                </a>
+              );
+            })}
+          </div>
+        </div>
+      ))}
+
+      <div class="care-directory-cta text-center">
+        <a href="/#contact" class="btn btn--primary">
+          Request an Appointment
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding-top: 10rem;
+    padding-bottom: var(--space-xl);
+    text-align: center;
+  }
+
+  .page-hero-sub {
+    font-size: 1.1rem;
+    color: var(--muted);
+    max-width: 58ch;
+    margin-top: var(--space-sm);
+  }
+
+  .care-directory {
+    background: var(--paper-deep);
+  }
+
+  .care-group + .care-group {
+    margin-top: var(--space-2xl);
+  }
+
+  .care-group-title {
+    font-size: clamp(1.5rem, 2.8vw, 2rem);
+  }
+
+  .care-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+  }
+
+  .care-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: var(--space-lg);
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .care-card-photo {
+    display: block;
+    width: calc(100% + 2 * var(--space-lg));
+    max-width: none;
+    height: 180px;
+    margin: calc(var(--space-lg) * -1) calc(var(--space-lg) * -1) var(--space-md);
+    object-fit: cover;
+    border-bottom: 1px solid rgba(70, 52, 32, 0.1);
+  }
+
+  .care-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+    transition: color var(--duration-fast) ease;
+  }
+
+  .care-card:hover h3 {
+    color: var(--teal-glow);
+  }
+
+  .care-card p {
+    font-size: 0.9rem;
+    margin-bottom: var(--space-md);
+    flex-grow: 1;
+  }
+
+  .care-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--font-heading);
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--teal-glow);
+  }
+
+  .care-directory-cta {
+    margin-top: var(--space-2xl);
+  }
+
+  @media (max-width: 1024px) {
+    .care-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 680px) {
+    .care-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

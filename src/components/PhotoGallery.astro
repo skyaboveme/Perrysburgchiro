@@ -26,8 +26,8 @@ const slides = [
   },
   {
     src: '/gallery/IMG_5248.jpg',
-    alt: 'Dr. Taylor reviewing a digital X-ray with a patient',
-    label: 'Digital X-Ray',
+    alt: 'Dr. Taylor reviewing a Neuro Scan with a patient',
+    label: 'Neuro Scan',
   },
   {
     src: '/gallery/IMG_5302.jpg',
@@ -80,6 +80,7 @@ const slides = [
               width="1200"
               height="800"
               loading={index === 0 ? 'eager' : 'lazy'}
+              decoding="async"
             />
             <figcaption>{slide.label}</figcaption>
           </figure>
